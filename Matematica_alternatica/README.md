@@ -4,7 +4,7 @@ Esse programa foi feito com a finalidade de aprendizado de cobol, para melhor a 
 
 ## TECNICAS USADAS
 
-Linguagem: COBOL
-IDE: VScode
+- **Linguagem:** COBOL
+- **IDE:** VScode
 
 ## VARIAVEIS
