@@ -10,8 +10,8 @@
          01 WS-PRODUTOS             PIC 9(03)    VALUE 0.
          01 WS-PARCELAS             PIC 9(05)V99 VALUE 0.
          01 WS-TOTAL                PIC 9(03)V99 VALUE 0.
-         01 WS-VALOR-DESCONTO       PIC 9(02)V99  VALUE 0.
-         01 WS-VALOR-PARCELA        PIC 9(03)V99  VALUE 0.
+         01 WS-VALOR-DESCONTO       PIC 9(02)V99 VALUE 0.
+         01 WS-VALOR-PARCELA        PIC 9(03)V99 VALUE 0.
       
       *===== TRABALHO MATEMATICO ======*
          01 WS-RESTO               PIC 9(03)V99  VALUE 0.
@@ -39,20 +39,25 @@
        PROCEDURE DIVISION.
       *====== ATRIBUICAO DE VALORES ======*
          0000-PRINCIPAL.
+            PERFORM 1000-INICIALIZAR
+            PERFORM 2000-PROCESSAR
+            PERFORM 3000-EXIBIR
+            STOP RUN.
 
-           MOVE 49.90             TO WS-PRECO.
-           MOVE 10                TO WS-VALOR-DESCONTO.
-           MOVE 3                 TO WS-PRODUTOS.
-           MOVE 4                 TO WS-PARCELAS.
+          1000-INICIALIZAR.
+            MOVE 49.90 TO WS-PRECO
+            MOVE 10    TO WS-VALOR-DESCONTO
+            MOVE 3     TO WS-PRODUTOS
+            MOVE 4     TO WS-PARCELAS.
       * ====== PEFORMS ======*
-           PERFORM 1100-CALCULAR-DESCONTO
-           PERFORM 1200-CALCULAR-PARCELAS
-           PERFORM 2000-CALCULAR-TEMPO
-           PERFORM 3000-EXIBIR
+         
+         2000-PROCESSAR.
+            PERFORM 2100-CALCULAR-DESCONTO
+            PERFORM 2200-CALCULAR-PARCELAS
+            PERFORM 2300-CALCULAR-TEMPO.
+           
 
-           STOP RUN.
-
-         1100-CALCULAR-DESCONTO.
+         2100-CALCULAR-DESCONTO.
             MULTIPLY WS-PRODUTOS BY WS-PRECO
                GIVING WS-SUBTOTAL ROUNDED
             END-MULTIPLY
@@ -61,14 +66,14 @@
                GIVING WS-TOTAL ROUNDED
             END-SUBTRACT.
 
-         1200-CALCULAR-PARCELAS.
+         2200-CALCULAR-PARCELAS.
             DIVIDE WS-TOTAL BY WS-PARCELAS
                GIVING WS-VALOR-PARCELA
                REMAINDER WS-RESTO
             END-DIVIDE.
 
       *====== DIVISÃO DE TEMPO =====*
-         2000-CALCULAR-TEMPO.
+         2300-CALCULAR-TEMPO.
             DIVIDE WS-TOTAL-SEGUNDOS BY 3600
                GIVING WS-HORAS
                REMAINDER WS-RESTO-TEMPO
