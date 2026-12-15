@@ -1,6 +1,6 @@
 ## ESTUDO DE MATEMATICA ALTERNATIVA EM COBOL
 
-Programa em COBOL que calcula o subtotal e o total de uma compra com desconto, divide o valor em parcelas (com o resto) e converte segundos em horas, minutos e segundos. Feito para praticar `MULTIPLY`, `SUBTRACT`, `DIVIDE ... REMAINDER`, `ROUNDED` e a organização do código em parágrafos com `PERFORM`.
+Programa em COBOL que calcula o subtotal e o total de uma compra com desconto, divide o valor em parcelas (com o resto) e converte segundos em horas, minutos e segundos. Feito para praticar `MULTIPLY`, `SUBTRACT`, `DIVIDE, REMAINDER`, `ROUNDED` e a organização do código em parágrafos com `PERFORM`.
 
 ## TECNICAS E FERRAMENTAS USADAS
 
@@ -59,3 +59,10 @@ Essa parte por mais que seja diferente da anterior serviu para a pratica do proj
 | 2200-CALCULAR-PARCELAS | Divide o total pelas parcelas, guardando o resto |
 | 2300-CALCULAR-TEMPO | Converte segundos em horas, minutos e segundos |
 | 3000-EXIBIR | Move os resultados para os campos editados e mostra na tela |
+
+## Como rodar
+- No terminal use:
+- cobc -x Matalt.cbl
+- .\Matalt.exe
+
+## Saída esperada
