@@ -8,3 +8,14 @@ Esse programa foi feito com a finalidade de aprendizado de cobol, para melhor a 
 - **IDE:** VScode
 
 ## VARIAVEIS
+
+| Variavel                 | Função | Tamanho | PIC      |
+|-------------------------|---------|---------|----------|
+| WS-PRECO | Armazena o preço do produto     | 3       | `9(03)V99 VALUE 0.`   |
+| WS-PRODUTOS          | Armazena a quantidades de produtos   | 3      | `9(03) VALUE 0.`  |
+| WS-PARCELAS          | Armazena a quantidade de parcelas   | 5      | `9(05)V99 VALUE 0.`  |
+| WS-TOTAL             | Recebe o valor da subtração arrendondada entre WS-VALOR-DESCONTO e WS-SUBTOTAL      | 3       | `9(03)V99 VALUE 0.`   |
+| WS-VALOR-DESCONTO    | Recebe o valor do desconto que vai vai ser aplicado nos calculos   | 2       | `9(02)V99 VALUE 0.`   |
+| WS-VALOR-PARCELA             | Recebe o valor da parcela arrendondada entre WS-TOTAL e WS-PARCELAS      | 3       | `9(03)V99 VALUE 0.`   |
+| WS-RESTO             | Pega o resto do resultado do calculo arredondado de WS-VALOR-PARCELA     | 5       | `PIC 9(03)V99  VALUE 0.`   |
+| WS-SUBTOTAL             | Recebe o valor da subtração arrendondada entre WS-PRODUTOS e WS-PRECO      | 5       | `PIC 9(03)V99  VALUE 0.`   |
