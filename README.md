@@ -6,8 +6,9 @@ em sistemas mainframe.
 
 ## Projetos
 
-- [01 - Salários](./01-salarios) — leitura de arquivo, contadores por categoria
-- [02 - Vendas por Região](./02-vendas-regiao) — quebra de controle, subtotais e total geral
+- [01 - Salários](./01-salarios)
+- [02 - Vendas por Região](./02-vendas-regiao)
+- [03 - Matemática Alternativa](./03-Matematica_alternativa) 
 
 ## Tecnologias
 GnuCOBOL (ambiente local de estudo)
