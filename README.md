@@ -7,8 +7,8 @@ em sistemas mainframe.
 ## Projetos
 
 - [01 - Salários](./01-salarios)
-- [02 - Vendas por Região](./02-vendas-regiao)
-- [03 - Matemática Alternativa](./Matematica_alternativa) 
+- [02 - Vendas por Região](./vendas-regiao)
+- [03 - Matemática Alternativa](./Matemática_alternativa) 
 
 ## Tecnologias
 GnuCOBOL (ambiente local de estudo)
